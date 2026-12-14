@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sierra Madre Casino</title>
+    <link rel="icon" type="image/x-icon" href="casino.ico">
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="music" loop>
+    <source src="background.mp3" type="audio/mpeg">
+</audio>
+<button id="musicButton" onclick="playMusic()">
+    ▶ Play Music
+</button>
+    <div class="header">
+        <h1>Sierra<span>Madre</span>Casino</h1>
+
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#Services">Services</a>
+            <a href="#footage">footage</a>
+            <a href="#contact">Contact</a>
+            
+        </div>
+    </div>
+
+    <div class="main" id="home">
+        <h2>Explore,Dream, <span>A Chance to Begin Again</span></h2>
+        <p>Welcome to the Sierra madre Casino<br>
+        a place where wealth, excitement, and intrigue await around every corner.</p>
+        <a class="button" href="#Services">Explore More</a>
+    </div>
+
+    <div class="about" id="about">
+        <h2>About Sierra Madre</h2>
+        <p>
+            Has your life taken a turn?
+            Do troubles beset you? Has fortune left you behind? 
+            If so, the Sierra Madre Casino, in all its glory, is inviting you to Begin Again.
+            Come to a place where wealth, excitement, and intrigue await around every corner. 
+            Stroll along the winding streets of our beautiful resort, make new friends... or rekindle old flames.
+             Let your eyes take in the luxurious expanse of the open desert, under clear starlit skies. Gaze straight on into the sunset from our Villa rooftops. Countless diversions await. Gamble in our casino, take in the theater, or stay in one of our exclusive executive suites that will shelter you - and cater to your every whim.</p>
+        <p>So if life's worries have weighed you down... if you need an escape from your troubles... or if you just need an opportunity to begin again, join us. Let go and leave the world behind at the Sierra Madre grand opening, this October. We'll be waiting.</p>
+    </div>
+
+    <div class="Services" id="Services">
+        <h2>Our World</h2>
+
+        <div class="card1" >
+            <a href="#card">Casino</a>
+            <p>Win Big Tonight</p>
+        </div>
+
+        <div class="card2">
+            <a href="#card">Lounge</a>
+            <p>What ever You Appetite Desires</p>
+        </div>
+
+        <div class="card3">
+            <a href="#card">Theater</a>
+            <p>Reflect And Relax</p>
+        </div>
+
+        <div class="card4">
+            <a href="#card">Suite</a>
+            <p>A Perfect Place for you to Stay</p>
+        </div>
+
+    </div>
+        <section class="about">
+            <h1>Disclaimer</h1>
+            <p>Saddly the Services Section is Out Of Service Duo to issues<br> We try to fix the Problem as soon As we Could<br>Thank you For your patience</p>
+        <section class="footage" id="footage">
+        <section class="video">
+            <h1>Footage</h1>
+    <video width="800" controls>
+        <source src="videos/casino.mp4" type="video/mp4">
+    </video>
+</section>
+
+    </div>
+      <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: VeraKeys@Villa.com</p>
+        <p>Thank you for visiting Sierra Madre Casino  Hope you enjoyed your stay</p>
+    </div>
+    <div>
+
+
+<script>
+
+function playMusic() {
+    var music = document.getElementById("music");
+    var button = document.getElementById("musicButton");
+    if (music.paused) {
+        music.play();
+        button.innerHTML = "⏸ Pause Music";
+    }
+    else {
+        music.pause();
+        button.innerHTML = "▶ Play Music";
+    }
+}
+</script>
+</body>
+</html>
